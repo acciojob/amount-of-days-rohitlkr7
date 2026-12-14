@@ -1,5 +1,5 @@
 //your JS code here. If required.
-function dayOfAYear (year){
+function daysOfAYear (year){
 	if(year % 400 === 0){
 		return 366;
 	}else if(year % 100 ===0){
